@@ -1,0 +1,28 @@
+# Build outputs & Gradle cache
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+
+# Prebuilt native TDLib .so binaries (fetched from TGX-Android/tdlib; prebuilt APKs are in Releases)
+app/src/main/jniLibs/
+*.so
+
+# Local environment & signing secrets (NEVER commit!)
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+tmp/
+
+# Local helper build scripts
+build_all.ps1
+fix_ndk_and_deploy.ps1

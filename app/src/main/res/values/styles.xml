@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pure Android platform Material Dark theme: zero AppCompat overhead (~0 KB RAM / 0 ms inflation overhead) -->
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#1C2733</item>
+        <item name="android:colorPrimaryDark">#151E27</item>
+        <item name="android:colorAccent">#64B5EF</item>
+        <item name="android:windowBackground">#17212B</item>
+        <item name="android:statusBarColor">#151E27</item>
+        <item name="android:navigationBarColor">#151E27</item>
+        <item name="android:textColorPrimary">#F5F5F5</item>
+        <item name="android:textColorSecondary">#8A9AA9</item>
+    </style>
+</resources>
